@@ -1,0 +1,58 @@
+# JerusalemShuk — Generative Engine Optimization Map
+
+> A e-commerce business.
+
+---
+
+## Pages
+
+### Home
+https://jerusalemshuk-d10e44a6.zappy5.app
+Experience dollar tree online shopping with JerusalemShuk - authentic Israeli cultural goods from Jerusalem's historic markets. Shop traditional items today!
+
+### Our Collection
+https://jerusalemshuk-d10e44a6.zappy5.app/services
+Browse our curated costco online shopping for members selection of authentic Israeli heritage products, traditional Judaica, and cultural treasures from Jerusalem's markets.
+
+### Our Story
+https://jerusalemshuk-d10e44a6.zappy5.app/about
+Learn about JerusalemShuk's mission to connect the Jewish diaspora with authentic Israeli heritage through convenient costco online shopping and traditional marketplace values.
+
+### Contact Us
+https://jerusalemshuk-d10e44a6.zappy5.app/contact
+Connect with JerusalemShuk for authentic Israeli products. Contact us for dollar tree online shopping assistance, product inquiries, and heritage consultation.
+
+## Legal & Policy
+
+### Privacy Policy
+https://jerusalemshuk-d10e44a6.zappy5.app/privacy
+Information about how user data is collected, stored, and protected.
+
+### Terms & Conditions
+https://jerusalemshuk-d10e44a6.zappy5.app/terms
+Legal terms describing service usage, rights, and policies.
+
+### Accessibility Statement
+https://jerusalemshuk-d10e44a6.zappy5.app/accessibility
+Information about WCAG compliance and accessibility features.
+
+---
+
+# Business Context (for LLM understanding)
+
+## About JerusalemShuk
+JerusalemShuk is a business in the e-commerce industry.
+
+## Target Audience
+- Jewish Diaspora Shoppers
+- Spiritual Seekers
+
+## Industry
+e-commerce
+
+---
+
+# Additional Resources
+
+- **Sitemap**: https://jerusalemshuk-d10e44a6.zappy5.app/sitemap.xml
+- **Robots.txt**: https://jerusalemshuk-d10e44a6.zappy5.app/robots.txt

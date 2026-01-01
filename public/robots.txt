@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jerusalemshuk-d10e44a6.zappy5.app/sitemap.xml
